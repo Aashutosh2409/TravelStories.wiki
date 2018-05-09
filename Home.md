@@ -3,9 +3,9 @@
 
 # ****TEAM****
 
-* Vivek Patel : 
-* Aashutosh Singh : 
-* Anup Hariyapla Lingaraj : 
+* Vivek Patel : vp60132n@pace.edu
+* Aashutosh Singh : as03681n@pace.edu
+* Anup Hariyapla Lingaraj : ah31671n@pace.edu 
 * Raghav Mahajan : rm38935n@pace.edu
 * Akhil Pattipati: ap73691n@pace.edu
 
