@@ -23,8 +23,7 @@ The important role of our web application platform is to provide a better and re
 [Power Point Presentation](https://docs.google.com/viewer?a=v&pid=forums&srcid=MTA5NTU0OTAxMTMwMDg4NTcyNzMBMDYwMTQxMjA4MzEzNjQ2NzM0MDABM3EyLTQ2NFRDUUFKATAuMQEBdjI&authuser=0)
 
 # **Documents**
-https://trello-attachments.s3.amazonaws.com/5a7db96907db3dc4f38dafcd/5af2392b587a32a15323c513/98dd85bdf00ffe20d811dbf0021a5e30/TravelStories_CS691_Tech_Paper.docx
-
+[Technical paper](https://trello-attachments.s3.amazonaws.com/5a7db96907db3dc4f38dafcd/5af2392b587a32a15323c513/98dd85bdf00ffe20d811dbf0021a5e30/TravelStories_CS691_Tech_Paper.docx)
 
 # Technologies and Tools
 ***
