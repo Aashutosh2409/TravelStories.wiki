@@ -20,11 +20,14 @@ The important role of our web application platform is to provide a better and re
 ***
 
 # Presentation
-[Power Point Presentation](https://docs.google.com/viewer?a=v&pid=forums&srcid=MTA5NTU0OTAxMTMwMDg4NTcyNzMBMDYwMTQxMjA4MzEzNjQ2NzM0MDABM3EyLTQ2NFRDUUFKATAuMQEBdjI&authuser=0)
+[Mid Sem Power Point Presentation ](https://docs.google.com/viewer?a=v&pid=forums&srcid=MTA5NTU0OTAxMTMwMDg4NTcyNzMBMDYwMTQxMjA4MzEzNjQ2NzM0MDABM3EyLTQ2NFRDUUFKATAuMQEBdjI&authuser=0)
+
+[Final Presentation](https://trello-attachments.s3.amazonaws.com/5a7db96907db3dc4f38dafcd/5af2392b587a32a15323c513/b6256439cf309e45a859c96fb9158255/CS691_TravelStories_Presentation_v0.2.pptx)
 
 # **Documents**
 [Technical paper](https://trello-attachments.s3.amazonaws.com/5a7db96907db3dc4f38dafcd/5af2392b587a32a15323c513/98dd85bdf00ffe20d811dbf0021a5e30/TravelStories_CS691_Tech_Paper.docx)
 
+[User Stories](https://trello-attachments.s3.amazonaws.com/5a7db96907db3dc4f38dafcd/5af2392b587a32a15323c513/5040de958b5bb97689e89c26ec146f24/Team_A-_User_Stories_.xlsx)
 # Technologies and Tools
 ***
 * Node.js
