@@ -27,7 +27,8 @@ The important role of our web application platform is to provide a better and re
 # **Documents**
 [Technical paper](https://trello-attachments.s3.amazonaws.com/5a7db96907db3dc4f38dafcd/5af2392b587a32a15323c513/98dd85bdf00ffe20d811dbf0021a5e30/TravelStories_CS691_Tech_Paper.docx)
 
-[User Stories](https://trello-attachments.s3.amazonaws.com/5a7db96907db3dc4f38dafcd/5af2392b587a32a15323c513/5040de958b5bb97689e89c26ec146f24/Team_A-_User_Stories_.xlsx)
+[Test Cases](https://trello-attachments.s3.amazonaws.com/5a7db96907db3dc4f38dafcd/5af2392b587a32a15323c513/3748b4ab86e32120c7c031ba4d522c70/CS691_TravelStories_Part-I_Final_Test_Cases_v0.1.xlsx)
+[User Stories](https://trello-attachments.s3.amazonaws.com/5a7db96907db3dc4f38dafcd/5af2392b587a32a15323c513/e83ab5d16496887fff9cc2cfdbacd275/CS691_TravelStories_Part-I_Final_User_Stories_v0.1.xlsx)
 # Technologies and Tools
 ***
 * Node.js
